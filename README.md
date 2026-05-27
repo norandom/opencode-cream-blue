@@ -1,7 +1,8 @@
 # opencode-cream-blue
 
-Two opencode themes. Warm white background with blue accents, or dark navy
-background with cream text. No pure black, no harsh contrasts.
+Three opencode themes. Warm white background with blue accents, dark navy
+background with cream text, or saturated cobalt with gold accents. No pure
+black, no harsh contrasts.
 
 ### Light
 
@@ -11,14 +12,20 @@ background with cream text. No pure black, no harsh contrasts.
 
 ![cream-blue-dark](cream-blue-dark.png)
 
+### Cobalt
+
+Saturated IBM/Borland-style blue background with gold and cream accents.
+
+![cream-blue-cobalt](cream-blue-cobalt.png)
+
 ## Install
 
 Copy to your global themes directory:
 
     cp -R .opencode/themes/* ~/.config/opencode/themes/
 
-Restart opencode, then run `/theme` and pick `cream-blue-dark` or
-`cream-blue-light`.
+Restart opencode, then run `/theme` and pick `cream-blue-dark`,
+`cream-blue-light`, or `cream-blue-cobalt`.
 
 ## What you get
 
@@ -28,7 +35,11 @@ steel blue UI elements. Gold for strings and code.
 **cream-blue-light** — warm cream (#FFF8F0) background, navy (#2B4570) text,
 same blue family. Reads well in daylight.
 
-Both use warm greens and reds for diff markers instead of the usual neon.
+**cream-blue-cobalt** — saturated cobalt (#0049B2) background, cream text,
+warm gold (#F1DC9A) for strings and headings. Classic DOS Edit / Borland
+Turbo Pascal aesthetic.
+
+All three use warm greens and reds for diff markers instead of the usual neon.
 
 ## Color theory
 
